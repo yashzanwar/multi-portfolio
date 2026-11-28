@@ -1,0 +1,32 @@
+# Secrets — never commit
+.env
+*.db
+*.db-journal
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+
+# Algo data (recordings, bhavcopy cache)
+backend/data/
+backend/backups/
+macos/.build/
+.hypothesis/
+.vite/
+day-trader-skill/
+Downloads
+*.pem
+*.key

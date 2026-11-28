@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background:
+      radial-gradient(circle at 12% -10%, rgba(31, 122, 116, 0.16), transparent 32%),
+      radial-gradient(circle at 92% -8%, rgba(188, 76, 66, 0.12), transparent 28%),
+      linear-gradient(180deg, #f7f2e8 0%, #f1ebdf 100%);
+    color: #1f1f1b;
+    font-family: "IBM Plex Sans", ui-sans-serif, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #d9d1c0 transparent;
+  }
+}
+
+@layer utilities {
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+
+  .display {
+    font-family: "Space Grotesk", "IBM Plex Sans", ui-sans-serif, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .surface {
+    @apply rounded-card border border-border/80 bg-surface shadow-soft;
+  }
+
+  .surface-strong {
+    @apply rounded-card border border-border bg-surface shadow-panel;
+  }
+
+  .fade-up {
+    animation: fade-up 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
